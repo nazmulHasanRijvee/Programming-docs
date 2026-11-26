@@ -21,50 +21,51 @@ Core widget catalog + everything about how things _look_.
 - f11_part_2_of_responsive_ui_and_packages
 - f12_flutter_context_extras
 - f13_flutter_extras_of_basic
-- f14_part2_of_flutter_extras_of_basic
-- f15_advanced_ui_designs_of_flutter
+- f14_advanced_ui_designs_of_flutter
 
 ### 02_Navigation
 
-- f8_navigation_in_flutter
-- f9_navigator_two_or_go_router_advanced
+- f1_navigation_in_flutter
+- f2_navigator_two_or_go_router_advanced
 
 ### 03_State_Management
 
 Every state-management system we've studied, kept together so we can compare them side by side.
 
-- f34_state_management_flutter
-- f35_provider_state_management_flutter
-- f36_riverpod_state_management
-- f37_code_generation_using_@riverpod
-- f38_getx_state_management
-- f39_getx_media_query_theme_and_localization
-- f40_bloc_state_management
-- f41_part_two_of_bloc_state_management
-- f42_get_it_service_locator_flutter_advanced
+- f1_state_management_flutter
+- f2_provider_state_management_flutter
+- f3_riverpod_state_management
+- f4_code_generation_using_@riverpod
+- f5_getx_state_management
+- f6_getx_media_query_theme_and_localization
+- f7_bloc_state_management
+- f8_part_two_of_bloc_state_management
+- f9_get_it_service_locator_flutter_advanced
 
-### 04_Networking_and_Data
+### 04_Networking_and_Database
 
-- f10_flutter_databases_self_study
-- f18_parsing_json_and_reading_api_in_flutter
-- f20_rest_api_basics_flutter
-- f21_dio_and_retrofit_advanced_api_calling
+- f1_flutter_databases_self_study
+- f2_parsing_json_and_reading_api_in_flutter
+- f3_part2_parsing_json_and_reading_api_in_flutter
+- f4_rest_api_basics_flutter
+- f5_dio_package_advanced_api_calling_in_flutter
+- f6_retrofit_code_generation_with_dio
 
 ### 05_Firebase_and_Notifications
 
-- f43_firebase_flutter
-- f44_firestore_flutter
-- f45_firebase_authentication_flutter
-- f46_firebase_crashlytics_and_analytics_for
-- f47_flutter_push_notifications
+- f1_firebase_flutter
+- f2_firestore_flutter
+- f3_firebase_authentication_flutter
+- f4_firebase_crashlytics_and_analytics_for
+- f5_flutter_push_notifications
 
 ### 06_Animations_and_Splash
 
-- f28_flutter_animations
-- f29_animation_transitions_flutter
-- f30_navigation_animations _(rename from "navigaton")_
-- f31_advanced_animations_rive_and_flutter _(rename from "advaned")_
-- f32_flutter_splash_screen
+- f1_flutter_animations
+- f2_animation_transitions_flutter
+- f3_navigation_animations
+- f4_advanced_animations_rive_and_flutter
+- f5_flutter_splash_screen
 
 ### 07_Security_and_Auth
 
@@ -73,15 +74,17 @@ Every state-management system we've studied, kept together so we can compare the
 
 ### 08_Packages_Tools_and_CLI
 
-Dev-environment and tooling notes — not app features, but things that make you productive.
+Dev-environment and tooling notes. Not app features, but things that make you productive.
 
-- f14_flutter_debug_and_android_studio_tools
-- f15_packages_of_flutter_self_study
-- f16_part_two_of_flutter_packages
-- f17_flutter_CLI_and_common_issues
-- f49_fvm_flutter_version_management
-- vscode_for_flutter _(rename → f60_vscode_for_flutter)_
-- mason_cli_for_flutter_app_template _(rename → f61_mason_cli_for_flutter_app_template)_
+- f1_flutter_debug_and_android_studio_tools
+- f2_packages_of_flutter_self_study
+- f3_part_two_of_flutter_packages
+- f4_flutter_common_issues
+- f5_flutter_and_dart_CLI
+- f6_flutter_internals_and_native_build
+- f7_fvm_flutter_version_management
+- f8_vscode_for_flutter
+- f9_mason_cli_for_flutter_app_template
 
 ### 09_Testing_and_Code_Quality
 
@@ -90,32 +93,32 @@ Dev-environment and tooling notes — not app features, but things that make you
 
 ### 10_Deployment_and_Release
 
-- f11_flutter_App_customization
-- f12_build_apks_of_flutter_project_self_study
-- f51_reduce_app_size_flutter
-- f52_flutter_flavors_in_deployment
-- f53_flutter_ci_cd_deployment
+- f1_flutter_app_customization
+- f2_build_apks_of_flutter_project
+- f3_reduce_app_size_flutter
+- f4_flutter_flavors_in_deployment
+- f5_flutter_ci_cd_deployment
 
 ### 11_Platform_Integrations
 
 Third-party services/OS features we're bolting on, not core Flutter.
 
-- f48_google_maps_for_flutter
-- f50_flutter_localization_or_internationalization
-- f58_flutter_url_launcher_and_deep_linking
+- f1_google_maps_for_flutter
+- f2_flutter_localization_or_internationalization
+- f3_flutter_url_launcher_and_deep_linking
 
 ### 12_Machine_Learning
 
-- f55_machine_learning_in_flutter
+- f1_machine_learning_in_flutter
 
 ### 13_Code_Generation
 
-- f59_dart_build_runner_and_code_generation
-- f62_json_serializable_code_generation
+- f1_dart_build_runner_and_code_generation_basics
+- f2_json_serializable_code_generation
 
-### 14_Native_Interop_and_Platform_Channels
+### 14_Platform_Channels_and_Native_Interop
 
-Anything crossing the Dart ↔ native boundary: `MethodChannel`, `EventChannel`, Dart FFI, writing our own platform-specific plugin (the Kotlin/Swift/ObjC/Java side included). This does **not** belong in [11_Platform_Integrations](#11_Platform_Integrations) that folder is for *consuming* someone else's SDK (Maps, url_launcher); this one is for *building the bridge ourself*
+Anything crossing the **Dart** ↔ native boundary: `MethodChannel`, `EventChannel`, Dart FFI, writing our own platform-specific plugin (the Kotlin/Swift/ObjC/Java side included). This does **not** belong in [11_Platform_Integrations](#11_Platform_Integrations) that folder is for *consuming* someone else's SDK (Maps, url_launcher); this one is for *building the bridge ourself*
 
 ---
 
